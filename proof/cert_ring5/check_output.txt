@@ -1,0 +1,7 @@
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients b076fad77c1a7cbc336ee304de1b899704526f51ea7473f7b678eb50c5c9eb14
+to be proved: E >= -0.4573 N for all networks without rings shorter than 5; 1 labels, trees of 13 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.138, 0 s
+   labels 1 of 1, 0 s
+K_e: 1 of 1 label patterns, 7 matrices positive
+PROVED: E >= -0.4573 N   (0 s)

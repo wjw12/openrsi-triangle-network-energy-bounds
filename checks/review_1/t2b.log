@@ -1,0 +1,5 @@
+{'calls': 651, 'checked': 651, 'bad': 0, 'work': 136307466} 2s
+19 {'calls': 687, 'checked': 687, 'bad': 0, 'work': 136342137} 2s
+733 {'calls': 912, 'checked': 909, 'bad': 0, 'work': 178024788} 3s
+67 {'calls': 1006, 'checked': 1003, 'bad': 0, 'work': 178525070} 3s
+1875 {'calls': 1545, 'checked': 1537, 'bad': 0, 'work': 369243843} 11s

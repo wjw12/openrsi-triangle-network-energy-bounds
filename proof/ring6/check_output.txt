@@ -1,0 +1,42 @@
+check21.py e67bae71a19d11b34a9058611c62d47e44d0639e195dd2b9a61de7483ab8713c 
+coefficients 4a11f7b58e48e7ef73eacbfb488f98b3147b3412790fd0640dd995e446466998 
+to be proved: E >= -0.45101 N for all networks without rings shorter than 6
+section 1: sum of K_v = H, 21 distinct sites; periodic boxes of L x L cells, L >= 3
+section 3: Y is exactly odd under the exchange of the two triangles of the central site, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (0, 0, 1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (0, 0, -1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 0, 0)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 2, 1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 2, -1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, -1), (0, 0, -1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 0, 0)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 2, 1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 2, -1)) positive, 0 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 0, 0)) positive, 1 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 2, 1)) positive, 1 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 2, -1)) positive, 1 s
+  sides ((0, 0, 1), (2, 2, 1), (2, 2, 1)) positive, 2 s
+  sides ((0, 0, 1), (2, 2, 1), (2, 2, -1)) positive, 3 s
+  sides ((0, 0, 1), (2, 2, -1), (2, 2, -1)) positive, 3 s
+  sides ((0, 0, -1), (0, 0, -1), (0, 0, -1)) positive, 3 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 0, 0)) positive, 3 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 2, 1)) positive, 3 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 2, -1)) positive, 3 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 0, 0)) positive, 3 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 2, 1)) positive, 3 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 2, -1)) positive, 3 s
+  sides ((0, 0, -1), (2, 2, 1), (2, 2, 1)) positive, 4 s
+  sides ((0, 0, -1), (2, 2, 1), (2, 2, -1)) positive, 4 s
+  sides ((0, 0, -1), (2, 2, -1), (2, 2, -1)) positive, 4 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 0, 0)) positive, 5 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 2, 1)) positive, 9 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 2, -1)) positive, 11 s
+  sides ((2, 0, 0), (2, 2, 1), (2, 2, 1)) positive, 20 s
+  sides ((2, 0, 0), (2, 2, 1), (2, 2, -1)) positive, 24 s
+  sides ((2, 0, 0), (2, 2, -1), (2, 2, -1)) positive, 26 s
+  sides ((2, 2, 1), (2, 2, 1), (2, 2, 1)) positive, 48 s
+  sides ((2, 2, 1), (2, 2, 1), (2, 2, -1)) positive, 59 s
+  sides ((2, 2, 1), (2, 2, -1), (2, 2, -1)) positive, 64 s
+  sides ((2, 2, -1), (2, 2, -1), (2, 2, -1)) positive, 67 s
+sections 4, 5: 238 blocks, largest 2427, together 2097152 states of 2^21 = 2097152, all positive; rounding of Z 5.6e-12
+PROVED: E >= -0.45101 N   (67 s)

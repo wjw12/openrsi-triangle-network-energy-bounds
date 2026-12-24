@@ -1,0 +1,11 @@
+pass  matrices of the tree against a direct evaluation with projectors, all S^z  5.0e-16  (1 s)
+pass  S^z = 1/2 contains the lowest eigenvalue  0.0e+00  (2 s)
+pass  without counterterm: -0.5000001 proved, -0.4999999 not    (3 s)
+pass  a target between the lowest eigenvalue and 1e-6 above it  lowest of the tested -0.4471999  (9 s)
+pass  counterterm multiplied by 1.05: valid, but the bound is worse    (10 s)
+pass  wrong transport of one arm    (11 s)
+pass  average with a wrong weight    (11 s)
+pass  one entry of Y changed by 2^-42: the block is not symmetric    (11 s)
+pass  wrong triangular factor    (11 s)
+pass  triangular factor with a huge entry  size of the triangular factor  (11 s)
+all tests passed

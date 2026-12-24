@@ -1,0 +1,8 @@
+((2, 0), (2, 0), (2, 0)) dim 13824 seed 0 steps 525 lowest Lanczos value -0.67643394 x2/3 = -0.45095596 margin 8.11e-05 2s
+((0, 2), (0, 2), (0, 2)) dim 13824 seed 0 steps 525 lowest Lanczos value -0.67643394 x2/3 = -0.45095596 margin 8.11e-05 2s
+((0, 0), (2, 2), (2, 2)) dim 41472 seed 0 steps 675 lowest Lanczos value -0.67645719 x2/3 = -0.45097146 margin 5.78e-05 19s
+((2, 0), (2, 0), (2, 2)) dim 41472 seed 0 steps 750 lowest Lanczos value -0.67649925 x2/3 = -0.45099950 margin 1.58e-05 19s
+((2, 2), (0, 2), (2, 0)) dim 41472 seed 0 steps 675 lowest Lanczos value -0.67649925 x2/3 = -0.45099950 margin 1.58e-05 21s
+((2, 0), (2, 2), (2, 2)) dim 124416 seed 0 steps 850 lowest Lanczos value -0.67644806 x2/3 = -0.45096537 margin 6.69e-05 27s
+((2, 2), (2, 2), (2, 2)) dim 373248 seed 0 steps 375 lowest Lanczos value -0.67647836 x2/3 = -0.45098558 margin 3.66e-05 28s
+((2, 2), (2, 2), (2, 2)) dim 373248 seed 1 steps 350 lowest Lanczos value -0.67647836 x2/3 = -0.45098558 margin 3.66e-05 24s

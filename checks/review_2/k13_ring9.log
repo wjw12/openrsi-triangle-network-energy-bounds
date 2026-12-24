@@ -1,0 +1,10 @@
+ring9 part 1 10 patterns 154 of 1540 lowest eigenvalue -0.4471938519 target -0.4472 margin 6.15e-06 48 s
+ring9 part 0 10 patterns 154 of 1540 lowest eigenvalue -0.4471999583 target -0.4472 margin 4.17e-08 48 s
+ring9 part 2 10 patterns 154 of 1540 lowest eigenvalue -0.4471986096 target -0.4472 margin 1.39e-06 48 s
+ring9 part 3 10 patterns 154 of 1540 lowest eigenvalue -0.4471998027 target -0.4472 margin 1.97e-07 48 s
+ring9 part 5 10 patterns 154 of 1540 lowest eigenvalue -0.4471963216 target -0.4472 margin 3.68e-06 51 s
+ring9 part 4 10 patterns 154 of 1540 lowest eigenvalue -0.4471995641 target -0.4472 margin 4.36e-07 51 s
+ring9 part 6 10 patterns 154 of 1540 lowest eigenvalue -0.4471973191 target -0.4472 margin 2.68e-06 51 s
+ring9 part 7 10 patterns 154 of 1540 lowest eigenvalue -0.4471977787 target -0.4472 margin 2.22e-06 51 s
+ring9 part 9 10 patterns 154 of 1540 lowest eigenvalue -0.4471998347 target -0.4472 margin 1.65e-07 58 s
+ring9 part 8 10 patterns 154 of 1540 lowest eigenvalue -0.4471998980 target -0.4472 margin 1.02e-07 58 s

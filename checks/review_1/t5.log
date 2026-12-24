@@ -1,0 +1,25 @@
+K4, ring 3: 6 spins, 12 bonds, vertices with 3/2/1 neighbours 4/0/0, shortest ring 3, energy -3.000000, per spin -0.500000, -0.45101 N VIOLATED  0s
+K(3,3), ring 4: 9 spins, 18 bonds, vertices with 3/2/1 neighbours 6/0/0, shortest ring 4, energy -3.969002, per spin -0.441000, -0.45101 N obeyed  0s
+cube, ring 4: 12 spins, 24 bonds, vertices with 3/2/1 neighbours 8/0/0, shortest ring 4, energy -5.444875, per spin -0.453740, -0.45101 N VIOLATED  0s
+Petersen, ring 5: 15 spins, 30 bonds, vertices with 3/2/1 neighbours 10/0/0, shortest ring 5, energy -6.499123, per spin -0.433275, -0.45101 N obeyed  0s
+Heawood without 1 spin: 20 spins, 38 bonds, vertices with 3/2/1 neighbours 12/2/0, shortest ring 6, energy -9.011175, per spin -0.450559, -0.45101 N obeyed  3s
+Heawood without 2 spins: 19 spins, 35 bonds, vertices with 3/2/1 neighbours 11/2/1, shortest ring 6, energy -8.287940, per spin -0.436207, -0.45101 N obeyed  2s
+Heawood without 3 spins (far apart): 18 spins, 30 bonds, vertices with 3/2/1 neighbours 8/6/0, shortest ring 6, energy -8.344676, per spin -0.463593, -0.45101 N VIOLATED  0s
+Heawood without 7 spins (a perfect matching: one ring of 14 bonds): 14 spins, 14 bonds, vertices with 3/2/1 neighbours 0/14/0, shortest ring 14, energy -6.263550, per spin -0.447396, -0.45101 N obeyed  0s
+ring of 6 vertices with two neighbours: 6 spins, 6 bonds, vertices with 3/2/1 neighbours 0/6/0, shortest ring 6, energy -2.802776, per spin -0.467129, -0.45101 N VIOLATED  0s
+ring of 8 vertices with two neighbours: 8 spins, 8 bonds, vertices with 3/2/1 neighbours 0/8/0, shortest ring 8, energy -3.651093, per spin -0.456387, -0.45101 N VIOLATED  0s
+ring of 10 vertices with two neighbours: 10 spins, 10 bonds, vertices with 3/2/1 neighbours 0/10/0, shortest ring 10, energy -4.515446, per spin -0.451545, -0.45101 N VIOLATED  0s
+ring of 12 vertices with two neighbours: 12 spins, 12 bonds, vertices with 3/2/1 neighbours 0/12/0, shortest ring 12, energy -5.387391, per spin -0.448949, -0.45101 N obeyed  0s
+ring of 14 vertices with two neighbours: 14 spins, 14 bonds, vertices with 3/2/1 neighbours 0/14/0, shortest ring 14, energy -6.263550, per spin -0.447396, -0.45101 N obeyed  0s
+ring of 16 vertices with two neighbours: 16 spins, 16 bonds, vertices with 3/2/1 neighbours 0/16/0, shortest ring 16, energy -7.142296, per spin -0.446394, -0.45101 N obeyed  0s
+13-site tree: 13 spins, 18 bonds, vertices with 3/2/1 neighbours 6/0/8, shortest ring none, energy -4.500000, per spin -0.346154, -0.45101 N obeyed  0s
+21-site tree: 21 spins, 30 bonds, vertices with 3/2/1 neighbours 10/0/12, shortest ring none, energy -7.500000, per spin -0.357143, -0.45101 N obeyed  3s
+ring of 6 vertices with 6 outer spins: 12 spins, 18 bonds, vertices with 3/2/1 neighbours 6/0/6, shortest ring 6, energy -4.500000, per spin -0.375000, -0.45101 N obeyed  0s
+ring of 10 vertices with 10 outer spins: 20 spins, 30 bonds, vertices with 3/2/1 neighbours 10/0/10, shortest ring 10, energy -7.500000, per spin -0.375000, -0.45101 N obeyed  1s
+Heawood, one vertex cut open: 21 spins, 39 bonds, vertices with 3/2/1 neighbours 13/0/3, shortest ring 6, energy -8.761706, per spin -0.417224, -0.45101 N obeyed  9s
+Heawood, vertices 0 and 7 cut open: 21 spins, 36 bonds, vertices with 3/2/1 neighbours 12/0/6, shortest ring 6, energy -8.394756, per spin -0.399750, -0.45101 N obeyed  9s
+Heawood, vertices 0 and 1 cut open: 21 spins, 36 bonds, vertices with 3/2/1 neighbours 12/0/6, shortest ring 6, energy -8.284378, per spin -0.394494, -0.45101 N obeyed  14s
+Heawood: 21 spins, 42 bonds, vertices with 3/2/1 neighbours 14/0/0, shortest ring 6, energy -9.172280, per spin -0.436775, -0.45101 N obeyed  15s
+Moebius-Kantor: 24 spins, 48 bonds, vertices with 3/2/1 neighbours 16/0/0, shortest ring 6, energy -10.589966, per spin -0.441249, -0.45101 N obeyed  101s
+Moebius-Kantor without 1 spin: 23 spins, 44 bonds, vertices with 3/2/1 neighbours 14/2/0, shortest ring 6, energy -10.202285, per spin -0.443578, -0.45101 N obeyed  63s
+Moebius-Kantor, one vertex cut open: 24 spins, 45 bonds, vertices with 3/2/1 neighbours 15/0/3, shortest ring 6, energy -10.147489, per spin -0.422812, -0.45101 N obeyed  183s

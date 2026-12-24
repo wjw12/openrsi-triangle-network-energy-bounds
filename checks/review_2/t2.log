@@ -1,0 +1,42 @@
+ring5 label choices: mine 1 check.py 1 same set True
+   largest difference between the matrices of check.py (as numbers) and my K_e, 2 label choices incl. the six lowest, 7, 9, 12 and 6 spins up: 7.3e-12  (0 s)
+   worst label choice 00000000, my lowest eigenvalue -0.4572900000: target +3e-09 from it -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 0)), 7 spins up
+   worst label choice 00000000, my lowest eigenvalue -0.4572900000: target +1e-09 from it -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 0)), 7 spins up
+   worst label choice 00000000, my lowest eigenvalue -0.4572900000: target -1e-09 from it -> accepted
+   worst label choice 00000000, my lowest eigenvalue -0.4572900000: target -3e-09 from it -> accepted
+   worst label choice 00000000, my lowest eigenvalue -0.4572900000: target -1e-08 from it -> accepted
+   wrong matrix product, one entry + 1 -> matrix product
+   wrong matrix product, one entry + (2^23 - 15) -> NOT noticed
+   part number outside the range -> K_e: 0 of 1 label patterns, 0 matrices positive | part 2 of 2 passed; the proof needs all parts   (0 s)
+   coefficients times 1.001 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 0)), 7 spins up
+   coefficients times 0.999 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 0)), 7 spins up
+   coefficients times -1.0 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 0)), 7 spins up
+   1 s
+ring7 label choices: mine 21 check.py 21 same set True
+   largest difference between the matrices of check.py (as numbers) and my K_e, 27 label choices incl. the six lowest, 7, 9, 12 and 6 spins up: 6.9e-12  (4 s)
+   worst label choice 00000001, my lowest eigenvalue -0.4489450861: target +3e-09 from it -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 1)), 7 spins up
+   worst label choice 00000001, my lowest eigenvalue -0.4489450861: target +1e-09 from it -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 1)), 7 spins up
+   worst label choice 00000001, my lowest eigenvalue -0.4489450861: target -1e-09 from it -> accepted
+   worst label choice 00000001, my lowest eigenvalue -0.4489450861: target -3e-09 from it -> accepted
+   worst label choice 00000001, my lowest eigenvalue -0.4489450861: target -1e-08 from it -> accepted
+   wrong matrix product, one entry + 1 -> matrix product
+   wrong matrix product, one entry + (2^23 - 15) -> NOT noticed
+   part number outside the range -> K_e: 0 of 21 label patterns, 0 matrices positive | part 22 of 21 passed; the proof needs all parts   (0 s)
+   coefficients times 1.001 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 1)), 7 spins up
+   coefficients times 0.999 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 1)), 7 spins up
+   coefficients times -1.0 -> not proved positive: labels ((0, 0), (0, 0)) ((0, 0), (0, 1)), 7 spins up
+   5 s
+ring9 label choices: mine 1540 check.py 1540 same set True
+   largest difference between the matrices of check.py (as numbers) and my K_e, 36 label choices incl. the six lowest, 7, 9, 12 and 6 spins up: 7.1e-12  (8 s)
+   worst label choice 11111112, my lowest eigenvalue -0.4471999583: target +3e-09 from it -> not proved positive: labels ((1, 1), (1, 1)) ((1, 1), (1, 2)), 7 spins up
+   worst label choice 11111112, my lowest eigenvalue -0.4471999583: target +1e-09 from it -> not proved positive: labels ((1, 1), (1, 1)) ((1, 1), (1, 2)), 7 spins up
+   worst label choice 11111112, my lowest eigenvalue -0.4471999583: target -1e-09 from it -> accepted
+   worst label choice 11111112, my lowest eigenvalue -0.4471999583: target -3e-09 from it -> accepted
+   worst label choice 11111112, my lowest eigenvalue -0.4471999583: target -1e-08 from it -> accepted
+   wrong matrix product, one entry + 1 -> matrix product
+   wrong matrix product, one entry + (2^23 - 15) -> NOT noticed
+   part number outside the range -> K_e: 0 of 1540 label patterns, 0 matrices positive | part 1541 of 1540 passed; the proof needs all parts   (1 s)
+   coefficients times 1.001 -> accepted (worst label choice only)
+   coefficients times 0.999 -> not proved positive: labels ((1, 1), (1, 1)) ((1, 1), (1, 2)), 7 spins up
+   coefficients times -1.0 -> not proved positive: labels ((1, 1), (1, 1)) ((1, 1), (1, 2)), 7 spins up
+   11 s

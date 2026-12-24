@@ -1,0 +1,6 @@
+ring5 labels 1 pair [0] above [[[0, 0], [0, 0]], [[0, 0], [0, 0]]] patterns up to symmetry 1
+  1 label arrangements; largest entry of Y 0.1382; violations: sym 0.0e+00, sz 0.0e+00, su2 1.2e-16, flip 0.0e+00, turn 0.0e+00, swap 6.9e-18, y2 1.4e-17  (0 s)
+ring7 labels 2 pair [0, 1] above [[[0, 0], [0, 0]], [[1, 1], [1, 1]]] patterns up to symmetry 21
+  64 label arrangements; largest entry of Y 0.1850; violations: sym 0.0e+00, sz 0.0e+00, su2 1.7e-16, flip 0.0e+00, turn 3.5e-18, swap 1.4e-17, y2 2.8e-17  (1 s)
+ring9 labels 4 pair [1, 0, 0, 1] above [[[1, 2], [2, 1]], [[0, 0], [0, 3]]] patterns up to symmetry (counted in t1b)
+  300 label arrangements; largest entry of Y 0.1938; violations: sym 0.0e+00, sz 0.0e+00, su2 1.8e-16, flip 0.0e+00, turn 1.7e-18, swap 2.8e-17, y2 2.8e-17  (7 s)

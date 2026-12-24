@@ -1,0 +1,11 @@
+((2, 0), (2, 0), (2, 2)) lowest -0.67649925 twice the total spin 1 types (2, 2, 4)
+((2, 2), (2, 2), (2, 2)) lowest -0.67647836 twice the total spin 1 types (3, 3, 3)
+((0, 0), (0, 0), (2, 0)) lowest -0.67646123 twice the total spin 1 types (1, 1, 2)
+((0, 0), (2, 2), (2, 2)) lowest -0.67645719 twice the total spin 1 types (0, 4, 4)
+((2, 0), (2, 2), (2, 2)) lowest -0.67644806 twice the total spin 5 types (2, 4, 4)
+((2, 0), (2, 0), (2, 0)) lowest -0.67643394 twice the total spin 7 types (2, 2, 2)
+((0, 0), (2, 0), (2, 2)) lowest -0.67642253 twice the total spin 3 types (1, 2, 3)
+((0, 0), (0, 0), (2, 2)) lowest -0.67639117 twice the total spin 1 types (0, 1, 4)
+((0, 0), (2, 0), (2, 0)) lowest -0.67639072 twice the total spin 3 types (1, 2, 2)
+((0, 0), (0, 0), (0, 0)) lowest -0.67636735 twice the total spin 1 types (0, 1, 1)
+105s

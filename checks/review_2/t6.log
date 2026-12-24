@@ -1,0 +1,8 @@
+ways to remove one site of every tetrahedron with a cubic cell of 16 sites: 24 ; shortest rings of the resulting networks (L = 3): [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 10, 10, 10, 10, 10, 10, 10, 10]
+L = 1: 12 sites, 8 triangles, simple graph True, shortest ring 4, shortest ring around the box 4, squared step lengths between triangle centres [9.777778] (unit 1/8 cell)
+L = 2: 96 sites, 64 triangles, simple graph True, shortest ring 8, shortest ring around the box 8, squared step lengths between triangle centres [9.777778] (unit 1/8 cell)
+L = 3: 324 sites, 216 triangles, simple graph True, shortest ring 10, shortest ring around the box none up to length 8, squared step lengths between triangle centres [9.777778] (unit 1/8 cell)
+L = 4: 768 sites, 512 triangles, simple graph True, shortest ring 10, shortest ring around the box none up to length 8, squared step lengths between triangle centres [9.777778] (unit 1/8 cell)
+L = 2: same network as triangles/lattices.py srs(L): True
+L = 3: same network as triangles/lattices.py srs(L): True
+L = 3: sizes of T_1, T_2, T_3 of every site: {(13, 29, 61)} ; S_1..S_4 of every triangle: {(9, 21, 45, 93)}

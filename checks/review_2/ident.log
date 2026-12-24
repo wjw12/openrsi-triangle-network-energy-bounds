@@ -1,0 +1,13 @@
+ring5 on Petersen (15 spins, shortest ring 5): Y(v;e) + Y(v;a1) + Y(v;a2) at 10 vertices: largest |sum| 3.2e-15, largest single term 2.8e+00; sum_e K_e = 4.839901551661+3.297223139857i, H = 4.839901551661+3.297223139857i, difference 2.8e-15  (0 s)
+ring5 on Heawood (21 spins, shortest ring 6): Y(v;e) + Y(v;a1) + Y(v;a2) at 14 vertices: largest |sum| 4.5e-15, largest single term 3.4e+00; sum_e K_e = 6.423304081516-3.838997589369i, H = 6.423304081516-3.838997589369i, difference 5.0e-15  (0 s)
+ring5 on McGee (36 spins, shortest ring 7): Y(v;e) + Y(v;a1) + Y(v;a2) at 24 vertices: largest |sum| 1.8e-14, largest single term 8.6e+01; sum_e K_e = -18.312943483264-1.206111462356i, H = -18.312943483264-1.206111462356i, difference 3.0e-14  (0 s)
+ring5 on hk3 (324 spins, shortest ring 10): Y(v;e) + Y(v;a1) + Y(v;a2) at 216 vertices: largest |sum| 7.9e-14, largest single term 5.3e+01; sum_e K_e = -20.974568965751-0.464498771612i, H = -20.974568965751-0.464498771612i, difference 8.1e-14  (0 s)
+ring7 on McGee (36 spins, shortest ring 7): Y(v;e) + Y(v;a1) + Y(v;a2) at 24 vertices: largest |sum| 9.3e-16, largest single term 6.8e-01; sum_e K_e = 3.165412152607-3.322711040295i, H = 3.165412152607-3.322711040295i, difference 8.9e-16  (1 s)
+ring7 on Tutte-Coxeter (45 spins, shortest ring 8): Y(v;e) + Y(v;a1) + Y(v;a2) at 30 vertices: largest |sum| 1.3e-13, largest single term 1.6e+01; sum_e K_e = 2.171112372486-6.971836188645i, H = 2.171112372486-6.971836188645i, difference 1.3e-13  (1 s)
+ring7 on hk3 (324 spins, shortest ring 10): Y(v;e) + Y(v;a1) + Y(v;a2) at 216 vertices: largest |sum| 9.2e-13, largest single term 2.3e+02; sum_e K_e = -6.414952476821-24.428198143077i, H = -6.414952476821-24.428198143078i, difference 1.0e-12  (3 s)
+ring7 on Heawood (21 spins, shortest ring 6): Y(v;e) + Y(v;a1) + Y(v;a2) at 14 vertices: largest |sum| 1.2e-15, largest single term 5.2e-01; sum_e K_e = -1.472299569631+6.131314843240i, H = -1.472299569631+6.131314843240i, difference 3.6e-15  (0 s)
+AssertionError: the sites of the tree are not distinct
+AssertionError: the sites of the tree are not distinct
+ring9 on Tutte12 (189 spins, shortest ring 12): Y(v;e) + Y(v;a1) + Y(v;a2) at 3 vertices: largest |sum| 1.6e-15, largest single term 1.4e-01  (199 s)
+ring9 on hk3 (324 spins, shortest ring 10): Y(v;e) + Y(v;a1) + Y(v;a2) at 3 vertices: largest |sum| 7.3e-14, largest single term 3.1e+00  (199 s)
+ring9 on Tutte12, 1 vertex, seed 0: largest |sum| 3.9e-15, largest single term 6.7e-01 (first run, copied from the terminal)

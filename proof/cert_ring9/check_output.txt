@@ -1,0 +1,101 @@
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 1 of 1540, 0 s
+   labels 501 of 1540, 17 s
+   labels 1001 of 1540, 32 s
+   labels 1501 of 1540, 45 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 1 of 10 passed; the proof needs all parts   (47 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 2 of 1540, 0 s
+   labels 502 of 1540, 17 s
+   labels 1002 of 1540, 32 s
+   labels 1502 of 1540, 45 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 2 of 10 passed; the proof needs all parts   (47 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 3 of 1540, 0 s
+   labels 503 of 1540, 14 s
+   labels 1003 of 1540, 29 s
+   labels 1503 of 1540, 44 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 3 of 10 passed; the proof needs all parts   (45 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 4 of 1540, 0 s
+   labels 504 of 1540, 14 s
+   labels 1004 of 1540, 29 s
+   labels 1504 of 1540, 43 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 4 of 10 passed; the proof needs all parts   (45 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 5 of 1540, 0 s
+   labels 505 of 1540, 16 s
+   labels 1005 of 1540, 31 s
+   labels 1505 of 1540, 46 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 5 of 10 passed; the proof needs all parts   (47 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 6 of 1540, 0 s
+   labels 506 of 1540, 16 s
+   labels 1006 of 1540, 31 s
+   labels 1506 of 1540, 46 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 6 of 10 passed; the proof needs all parts   (48 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 7 of 1540, 0 s
+   labels 507 of 1540, 15 s
+   labels 1007 of 1540, 31 s
+   labels 1507 of 1540, 46 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 7 of 10 passed; the proof needs all parts   (48 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 8 of 1540, 0 s
+   labels 508 of 1540, 16 s
+   labels 1008 of 1540, 31 s
+   labels 1508 of 1540, 46 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 8 of 10 passed; the proof needs all parts   (48 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 9 of 1540, 0 s
+   labels 509 of 1540, 16 s
+   labels 1009 of 1540, 32 s
+   labels 1509 of 1540, 47 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 9 of 10 passed; the proof needs all parts   (49 s)
+check.py 694ca4a8cf6b806bc982b18f0440109bb1d113b2b1ba7166644c2fd49da2e232
+coefficients c2dff03e413063ab8e671c72dc464e20e8344e78c0d9ab5e1baf58030049865e
+to be proved: E >= -0.4472 N for all networks without rings shorter than 9; 4 labels, trees of 61 sites
+counterterm: Y does not depend on the order of the arms and its sum over the three arms is exactly zero; largest entry 0.200, 1 s
+   labels 10 of 1540, 0 s
+   labels 510 of 1540, 16 s
+   labels 1010 of 1540, 32 s
+   labels 1510 of 1540, 47 s
+K_e: 154 of 1540 label patterns, 1078 matrices positive
+part 10 of 10 passed; the proof needs all parts   (49 s)
+PROVED: E >= -0.4472 N   (all ten parts, 1540 label choices, 10780 matrices)

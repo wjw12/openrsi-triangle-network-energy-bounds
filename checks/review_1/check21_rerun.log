@@ -1,0 +1,54 @@
+../../proof/ring6/check21.py:49: RuntimeWarning: divide by zero encountered in matmul
+  for j,y in enumerate(db): parts[i+j]=parts.get(i+j,0)+(x@y).astype(np.int64)
+../../proof/ring6/check21.py:49: RuntimeWarning: overflow encountered in matmul
+  for j,y in enumerate(db): parts[i+j]=parts.get(i+j,0)+(x@y).astype(np.int64)
+../../proof/ring6/check21.py:49: RuntimeWarning: invalid value encountered in matmul
+  for j,y in enumerate(db): parts[i+j]=parts.get(i+j,0)+(x@y).astype(np.int64)
+check21.py 1184a278fc3500283e6dd7e588cd1ba35feff93ae2fb698070574ef63894944e 
+coefficients 4a11f7b58e48e7ef73eacbfb488f98b3147b3412790fd0640dd995e446466998 
+to be proved: e0 >= -0.45101
+section 1: sum of K_v = H, 21 distinct sites; periodic boxes of L x L cells, L >= 3
+section 3: Y is exactly odd under the exchange of the two triangles of the central site, 0 s
+../../proof/ring6/check21.py:155: RuntimeWarning: divide by zero encountered in matmul
+  require(max(np.max(np.sum(U*U,1)),n*np.max(np.abs(V))**2)<2.0**52,'size of the triangular factor'); UU,UV,VV=U@U.T,U@V.T,V@V.T
+../../proof/ring6/check21.py:155: RuntimeWarning: overflow encountered in matmul
+  require(max(np.max(np.sum(U*U,1)),n*np.max(np.abs(V))**2)<2.0**52,'size of the triangular factor'); UU,UV,VV=U@U.T,U@V.T,V@V.T
+../../proof/ring6/check21.py:155: RuntimeWarning: invalid value encountered in matmul
+  require(max(np.max(np.sum(U*U,1)),n*np.max(np.abs(V))**2)<2.0**52,'size of the triangular factor'); UU,UV,VV=U@U.T,U@V.T,V@V.T
+  sides ((0, 0, 1), (0, 0, 1), (0, 0, 1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (0, 0, -1)) positive, 0 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 0, 0)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 2, 1)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, 1), (2, 2, -1)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, -1), (0, 0, -1)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 0, 0)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 2, 1)) positive, 1 s
+  sides ((0, 0, 1), (0, 0, -1), (2, 2, -1)) positive, 1 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 0, 0)) positive, 2 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 2, 1)) positive, 3 s
+  sides ((0, 0, 1), (2, 0, 0), (2, 2, -1)) positive, 3 s
+  sides ((0, 0, 1), (2, 2, 1), (2, 2, 1)) positive, 5 s
+  sides ((0, 0, 1), (2, 2, 1), (2, 2, -1)) positive, 6 s
+  sides ((0, 0, 1), (2, 2, -1), (2, 2, -1)) positive, 6 s
+  sides ((0, 0, -1), (0, 0, -1), (0, 0, -1)) positive, 6 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 0, 0)) positive, 7 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 2, 1)) positive, 7 s
+  sides ((0, 0, -1), (0, 0, -1), (2, 2, -1)) positive, 7 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 0, 0)) positive, 7 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 2, 1)) positive, 7 s
+  sides ((0, 0, -1), (2, 0, 0), (2, 2, -1)) positive, 7 s
+  sides ((0, 0, -1), (2, 2, 1), (2, 2, 1)) positive, 7 s
+  sides ((0, 0, -1), (2, 2, 1), (2, 2, -1)) positive, 7 s
+  sides ((0, 0, -1), (2, 2, -1), (2, 2, -1)) positive, 7 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 0, 0)) positive, 11 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 2, 1)) positive, 18 s
+  sides ((2, 0, 0), (2, 0, 0), (2, 2, -1)) positive, 22 s
+  sides ((2, 0, 0), (2, 2, 1), (2, 2, 1)) positive, 37 s
+  sides ((2, 0, 0), (2, 2, 1), (2, 2, -1)) positive, 45 s
+  sides ((2, 0, 0), (2, 2, -1), (2, 2, -1)) positive, 50 s
+  sides ((2, 2, 1), (2, 2, 1), (2, 2, 1)) positive, 87 s
+  sides ((2, 2, 1), (2, 2, 1), (2, 2, -1)) positive, 105 s
+  sides ((2, 2, 1), (2, 2, -1), (2, 2, -1)) positive, 114 s
+  sides ((2, 2, -1), (2, 2, -1), (2, 2, -1)) positive, 120 s
+sections 4, 5: 238 blocks, largest 2427, together 2097152 states of 2^21 = 2097152, all positive; rounding of Z 5.6e-12
+PROVED: e0 >= -0.45101   (120 s)

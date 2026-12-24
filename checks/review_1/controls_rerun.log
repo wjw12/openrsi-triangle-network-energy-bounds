@@ -1,0 +1,7 @@
+rejected as it must be: target -0.45095 | not proved positive: ((2, 0, 0), (2, 0, 0), (2, 0, 0)) S=7/2 dimension 410
+rejected as it must be: target -0.4508 | not proved positive: ((2, 0, 0), (2, 0, 0), (2, 0, 0)) S=1/2 dimension 497
+rejected as it must be: one coefficient changed by 2^-6 (the counterterm stays valid, the bound gets worse) | not proved positive: ((2, 0, 0), (2, 0, 0), (2, 0, 0)) S=1/2 dimension 497
+rejected as it must be: non-symmetric coefficients | stored coefficients
+rejected as it must be: wrong exchange matrices: Y no longer odd | Y is not odd under the exchange of the two sides
+rejected as it must be: wrong lattice | 21 distinct sites
+a true statement in the same sector passes

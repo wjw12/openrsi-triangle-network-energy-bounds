@@ -1,0 +1,13 @@
+pass  matrices of the tree against a direct evaluation with projectors, all S^z  6.7e-16  (0 s)
+pass  S^z = 1/2 contains the lowest eigenvalue  0.0e+00  (1 s)
+pass  sum of Y over the three arms on a random state of 9 spins  1.9e-16, one term 5.3e-01  (1 s)
+pass  sum of K_e over the network of 15 spins equals H on a random state  4.0e-16  (1 s)
+pass  without counterterm: -0.5000001 proved, -0.4999999 not    (1 s)
+pass  a target between the lowest eigenvalue and 1e-6 above it  lowest of the tested -0.4572900  (2 s)
+pass  counterterm multiplied by 1.05: valid, but the bound is worse    (2 s)
+pass  wrong transport of one arm    (2 s)
+pass  average with a wrong weight    (2 s)
+pass  one entry of Y changed by 2^-42: the block is not symmetric    (2 s)
+pass  wrong triangular factor    (2 s)
+pass  triangular factor with a huge entry  size of the triangular factor  (2 s)
+all tests passed
