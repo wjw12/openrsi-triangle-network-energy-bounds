@@ -63,4 +63,4 @@ The method was developed for corner-sharing tetrahedra: [bound for the pyrochlor
 
 ## License
 
-Code: Apache-2.0 (LICENSE). Text and data: CC BY 4.0.
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
